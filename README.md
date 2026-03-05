@@ -66,3 +66,8 @@ Designed an executive-focused analytics dashboard
 
 🔗 Live Dashboard
 (https://public.tableau.com/views/HRAnalyticDashboard_17723671186120/HRAnalyticDashboard?:language=en-US&:sid=&:redirect=auth&publish=yes&showOnboarding=true&:display_count=n&:origin=viz_share_link)
+
+Connect With Me
+
+LinkedIn: (https://www.linkedin.com/in/itsrachitjain/)
+GitHub: (https://github.com/itsrachitjain)
